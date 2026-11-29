@@ -1,0 +1,130 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; 
+    color: #333;
+    line-height: 1.6;
+    background-color: #fff;
+}
+
+a { text-decoration: none; color: #000; }
+ul { list-style: none; }
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    border-bottom: 1px solid #eee;
+}
+
+nav ul { display: flex; gap: 30px; }
+nav a { font-size: 14px; text-transform: uppercase; letter-spacing: 1px; }
+nav a:hover { color: #777; }
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 40px;
+    margin-top: 50px;
+    border-top: 1px solid #eee;
+    font-size: 12px;
+    color: #777;
+}
+
+/* Boutons globaux */
+.bouton {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #000;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 12px;
+    cursor: pointer;
+    border: 1px solid #000;
+}
+.bouton:hover { background: #fff; color: #000; }
+
+/* styles/global.css - En-tête Amélioré */
+
+/* Configuration de la barre de navigation */
+.contact-en-tete {
+}
+.en-tete-principal {
+    background-color: #ffffff;
+    padding: 30px 0;
+    position: sticky; /* L'en-tête reste visible au scroll */
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #f2f2 f2;
+}
+
+.conteneur-en-tete {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+/* Logo avec un point de couleur */
+.logo {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    color: #000;
+}
+
+.logo span {
+    color: #777; /* Le point final est plus discret */
+}
+
+/* Navigation avec effet de soulignement animé */
+.navigation ul {
+    display: flex;
+    gap: 40px;
+}
+
+.lien-nav {
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.lien-nav:hover {
+    color: #666;
+}
+
+/* Bouton Contact style "Pilule" */
+.pastille-contact {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #000;
+    color: #fff !important;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.pastille-contact:hover {
+    background-color: #333;
+}
+
+/* Petit point lumineux pour indiquer que le service est "disponible" */
+.point {
+    height: 8px;
+    width: 8px;
+    background-color: #00ff00; /* Vert */
+    border-radius: 50%;
+    display: inline-block;
+}
