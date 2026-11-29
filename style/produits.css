@@ -1,0 +1,60 @@
+/* styles/produits.css */
+.conteneur {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 40px;
+}
+
+.conteneur h2 {
+    font-weight: 300;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.grille-produits {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 20px 0;
+}
+
+.article-produit {
+    text-align: center;
+}
+
+.article-produit img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.article-produit a {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.article-produit .infos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 0 5px;
+}
+
+.article-produit .infos span:first-child {
+    font-weight: 400;
+}
+
+.article-produit .infos span:last-child {
+    font-weight: 600;
+}
+
+
